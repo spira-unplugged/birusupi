@@ -2,7 +2,6 @@
 layout: post
 title: "冬のヨーロッパ旅行記・後編【3週間・バックパック周遊】"
 author: "Birusupi"
-categories: blog
 tags: [travel, europe, packing, winter, backpack, rail]
 excerpt: "3週間の冬のヨーロッパ旅行日記 ドイツからスペイン、そして帰路へ"
 image: /assets/img/2026-01-22-eurotrip_travelogue/Salamander.jpg

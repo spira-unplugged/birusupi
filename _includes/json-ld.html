@@ -4,7 +4,7 @@
   - WebPage on every page.
   - BreadcrumbList on non-home pages.
   - BlogPosting on posts (linked to Person/Organization).
-  - CollectionPage + ItemList on listing pages (home, blog, archive).
+  - CollectionPage + ItemList on listing pages (blog, archive).
 {%- endcomment -%}
 
 {%- assign site_url = site.url | append: site.baseurl -%}
@@ -72,7 +72,7 @@
       "inLanguage": "{{ page.lang | default: site.lang | default: 'ja' }}",
       "author": { "@id": {{ person_id | jsonify }} },
       "publisher": { "@id": {{ org_id | jsonify }} },
-      "articleSection": {{ page.categories | first | default: "Blog" | jsonify }},
+      "articleSection": "Blog",
       {%- if page.tags and page.tags.size > 0 %}
       "keywords": {{ page.tags | join: ", " | jsonify }},
       {%- endif %}
@@ -96,7 +96,6 @@
       "description": {{ page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 | jsonify }},
       {%- endif %}
       "isPartOf": { "@id": {{ website_id | jsonify }} },
-      "inLanguage": "{{ page.lang | default: site.lang | default: 'ja' }}",
       {%- if page.last_modified_at or page.date %}
       "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
       {%- endif %}
@@ -106,7 +105,10 @@
         "url": "{{ page.image | absolute_url }}"
       },
       {%- endif %}
-      "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" }
+      {%- unless page.url == "/" %}
+      "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" },
+      {%- endunless %}
+      "inLanguage": "{{ page.lang | default: site.lang | default: 'ja' }}"
     }
 
     {%- comment -%} BreadcrumbList (skip home) {%- endcomment -%}
@@ -118,36 +120,21 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Home",
+          "name": "Blog",
           "item": "{{ '/' | absolute_url }}"
         }
-        {%- if page.layout == "post" -%}
-        {%- assign post_category = page.categories | first | default: "Blog" -%}
-        ,{
-          "@type": "ListItem",
-          "position": 2,
-          "name": {{ post_category | jsonify }},
-          "item": "{{ post_category | downcase | prepend: '/' | absolute_url }}"
-        },{
-          "@type": "ListItem",
-          "position": 3,
-          "name": {{ page.title | jsonify }},
-          "item": "{{ page.url | absolute_url }}"
-        }
-        {%- else -%}
         ,{
           "@type": "ListItem",
           "position": 2,
           "name": {{ page.title | default: site.title | jsonify }},
           "item": "{{ page.url | absolute_url }}"
         }
-        {%- endif -%}
       ]
     }
     {%- endunless -%}
 
     {%- comment -%} CollectionPage on listing-style pages {%- endcomment -%}
-    {%- assign listing_layouts = "home,archive-date,category" | split: "," -%}
+    {%- assign listing_layouts = "home,archive-date" | split: "," -%}
     {%- if listing_layouts contains page.layout -%}
     ,{
       "@type": "CollectionPage",

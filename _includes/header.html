@@ -6,7 +6,7 @@
     <nav class="menu-list">
       <div class="menu-group menu-primary">
         {% for item in site.data.settings.menu %}
-          <a href="{{ item.url | prepend: '/' | relative_url }}" class="menu-link">{{ item.name }}</a>
+          <a href="{{ item.url | relative_url }}" class="menu-link">{{ item.name }}</a>
         {% endfor %}
       </div>
       <div class="menu-group menu-social">
@@ -29,7 +29,7 @@
       <div class="dropdown-content">
         <div class="dropdown-section dropdown-nav">
           {% for item in site.data.settings.menu %}
-            <a href="{{ item.url | prepend: '/' | relative_url }}" class="menu-link">{{ item.name }}</a>
+            <a href="{{ item.url | relative_url }}" class="menu-link">{{ item.name }}</a>
           {% endfor %}
         </div>
         <div class="dropdown-divider" aria-hidden="true"></div>

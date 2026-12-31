@@ -1,0 +1,16 @@
+<section class="home-grid">
+  {% for post in include.posts %}
+    <article class="home-card">
+      <a href="{{ post.url | relative_url }}" class="home-card-link">
+        {% if post.image %}
+          <img class="home-card-media" src="{{ post.image | relative_url }}" alt=""{% if forloop.index > 2 %} loading="lazy"{% endif %} decoding="async">
+        {% endif %}
+        <div class="home-card-body">
+          <p class="home-card-date">{{ post.date | date: site.date_format }}</p>
+          <h2>{{ post.title }}</h2>
+          <p class="home-card-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 100 }}</p>
+        </div>
+      </a>
+    </article>
+  {% endfor %}
+</section>

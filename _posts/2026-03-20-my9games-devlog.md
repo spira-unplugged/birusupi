@@ -2,7 +2,6 @@
 layout: post
 title: "私を構成する9つのゲーム MY9GAMES（My 9 Games）開発の振り返り"
 author: "Birusupi"
-categories: documentation
 tags: [個人開発, Webアプリ, 公開運用, 設計, ポストモーテム, My9Games]
 excerpt: "個人開発のWEBアプリが超絶バズった記録"
 image: /assets/img/2026-03-20-my9games-devlog/001.png

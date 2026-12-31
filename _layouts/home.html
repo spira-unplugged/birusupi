@@ -1,9 +1,6 @@
 ---
 layout: default
-title: Home
 ---
-
-{% assign latest_post = site.posts | first %}
 
 <h1 class="visually-hidden">
   {%- if paginator.page == 1 -%}
@@ -13,49 +10,7 @@ title: Home
   {%- endif -%}
 </h1>
 
-<section class="home-grid">
-  {% if paginator.page == 1 and latest_post %}
-    <article class="home-card home-card-latest">
-      <a href="{{ latest_post.url | relative_url }}" class="home-card-link">
-        <div class="home-card-media" {% if latest_post.image %}style="background-image:url('{{ latest_post.image | relative_url }}')"{% endif %}></div>
-        <div class="home-card-body">
-          <p class="home-card-date">{{ latest_post.date | date: site.date_format }}</p>
-          <h2>{{ latest_post.title }}</h2>
-          <p class="home-card-excerpt">{{ latest_post.excerpt | strip_html | strip_newlines | truncate: 100 }}</p>
-        </div>
-      </a>
-    </article>
-  {% endif %}
-
-  {% if paginator.page == 1 %}
-    {% for post in site.posts offset:1 limit:5 %}
-      <article class="home-card">
-        <a href="{{ post.url | relative_url }}" class="home-card-link">
-          <div class="home-card-media" {% if post.image %}style="background-image:url('{{ post.image | relative_url }}')"{% endif %}></div>
-          <div class="home-card-body">
-            <p class="home-card-date">{{ post.date | date: site.date_format }}</p>
-            <h2>{{ post.title }}</h2>
-            <p class="home-card-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 100 }}</p>
-          </div>
-        </a>
-      </article>
-    {% endfor %}
-  {% else %}
-    {% assign page_offset = paginator.page | minus: 2 | times: 6 | plus: 6 %}
-    {% for post in site.posts offset:page_offset limit:6 %}
-      <article class="home-card">
-        <a href="{{ post.url | relative_url }}" class="home-card-link">
-          <div class="home-card-media" {% if post.image %}style="background-image:url('{{ post.image | relative_url }}')"{% endif %}></div>
-          <div class="home-card-body">
-            <p class="home-card-date">{{ post.date | date: site.date_format }}</p>
-            <h2>{{ post.title }}</h2>
-            <p class="home-card-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 100 }}</p>
-          </div>
-        </a>
-      </article>
-    {% endfor %}
-  {% endif %}
-</section>
+{% include post-grid.html posts=paginator.posts %}
 
 <div class="pagination">
   {% if paginator.previous_page %}

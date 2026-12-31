@@ -1,5 +1,4 @@
 @use "tokens" as *;
-@use "card" as *;
 
 .home-grid {
   display: grid;
@@ -12,15 +11,29 @@
 }
 
 .home-card-link {
-  @include card-link;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.45);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.72);
+  }
 }
 
 .home-card-media {
-  @include card-media;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
 }
 
 .home-card-body {
-  @include card-body;
+  padding: 14px 15px 15px;
 }
 
 .home-card-date {
@@ -38,7 +51,10 @@
 }
 
 .home-card-excerpt {
-  @include card-excerpt;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.62;
 }
 
 .pagination {

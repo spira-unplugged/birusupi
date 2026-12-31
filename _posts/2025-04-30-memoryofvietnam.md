@@ -2,7 +2,6 @@
 layout: post
 title: "数年前に行ったベトナム旅行記"
 author: "Birusupi"
-categories: blog
 tags: [ベトナム, ホーチミン, 海外旅行, メコン川, フォー, 旅行記]
 excerpt: "5年前に訪れたホーチミンの記憶を辿る。"
 image: /assets/img/2025-04-30-mov/image0.jpg
@@ -109,7 +108,7 @@ last_modified_at: 2025-04-30 00:00:00 +0900
 
 まるで良く熟れた桃と、ライチの清涼感と、杏仁豆腐の香りが一度に訪れてくるような、不思議な味だった。果肉はとろけるように甘く、それでいてまったくしつこくない。私は果肉を飲み込んだあと、舌の奥に残った甘みにしばらく集中していた。
 
-[![ミルクフルーツ]({{ site.baseurl }}/assets/img/2025-04-30-mov/Chrysophyllum_cainito_65748641.jpg)](https://commons.wikimedia.org/wiki/File:Chrysophyllum_cainito_65748641.jpg)
+[![ミルクフルーツ]({{ site.baseurl }}/assets/img/2025-04-30-mov/Chrysophyllum_cainito_65748641.jpg){:loading="lazy" decoding="async"}](https://commons.wikimedia.org/wiki/File:Chrysophyllum_cainito_65748641.jpg)
 <div style="text-align:center;">ミルクフルーツ（<a href="https://commons.wikimedia.org/wiki/File:Chrysophyllum_cainito_65748641.jpg">Wikimedia Commons</a>、作者 Klaus Wehrlin、CC0 1.0 — Public Domain）</div>
 
 帰りのバスに戻ると、ロシア人の夫婦はまた無言だった。私は窓の外を眺めながら、さっきのミルクフルーツの味をもう一度思い出していた。何故その時、自分でミルクフルーツの写真を撮らなかったのか…。帰国してからどのフルーツがミルクフルーツなのかを特定するのに結構苦労した。

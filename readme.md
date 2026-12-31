@@ -22,7 +22,7 @@ Jekyll 4 系をベースに、Millennial テーマをカスタムした構成で
 ## ディレクトリ設計
 
 - [_posts](_posts): ブログ記事（`YYYY-MM-DD-title.md`）
-- [pages](pages): 固定ページ（About, Blog, Documentation, Playlist など）
+- [pages](pages): 固定ページ（About, Playlist など）
 - [_layouts](_layouts): レイアウトテンプレート
 - [_includes](_includes): 共通パーツ（header/footer/シェア/Toc 等）
 - [_sass](_sass): セクション別スタイル
@@ -69,8 +69,8 @@ bundle exec jekyll serve
 ### 1. 記事を追加する
 
 1. `_posts` に `YYYY-MM-DD-<slug>.md` を追加
-2. Front Matter に `layout`, `title`, `categories`, `tags`, `excerpt`, `image` などを設定（`tags` は OGP / JSON-LD 用のメタデータのみ。タグ一覧ページは廃止済み）
-3. 記事画像は `assets/img/<post-id>/` に配置
+2. Front Matter に `layout`, `title`, `tags`, `excerpt`, `image` などを設定（`tags` は OGP / JSON-LD 用のメタデータのみ。タグ一覧ページは廃止済み）
+3. 記事画像は `assets/img/<post-id>/` に配置。ファイル名は `watercolor-sunset.jpg` のように内容が分かる半角英小文字・数字・ハイフンを使う
 4. `bundle exec jekyll serve` で表示確認
 
 ### 2. 固定ページを追加・更新する
@@ -88,6 +88,7 @@ bundle exec jekyll serve
 ## アーカイブとページネーション
 
 - **アーカイブ**: `/archive/:year/`, `/archive/:year/:month/` で自動生成
+- **Blog（トップページ）**: 全記事を新着順に表示。旧 `/blog` と `/documentation` はトップへ転送。
 - **ページネーション**: `/page/2/`, `/page/3/` など、1ページあたり6件で自動分割
 
 ## 公開について

@@ -64,12 +64,6 @@
   color: var(--line-strong);
 }
 
-.post-cover img {
-  width: 100%;
-  margin-top: 18px;
-  border-radius: 10px;
-}
-
 .post-layout {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
@@ -147,12 +141,6 @@
 
 .post-body a:hover {
   color: var(--accent);
-}
-
-.post-body img {
-  width: auto;
-  max-width: 100%;
-  border-radius: 12px;
 }
 
 .post-share {

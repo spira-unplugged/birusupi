@@ -2,7 +2,6 @@
 layout: post
 title: "冬のヨーロッパ旅行記・前編【3週間・バックパック周遊】"
 author: "Birusupi"
-categories: blog
 tags: [travel, europe, packing, winter, backpack, rail]
 excerpt: "3週間の冬のヨーロッパ旅行日記 中欧遊歩の旅路"
 image: /assets/img/2026-01-22-eurotrip_travelogue/Parliament.jpg
@@ -353,7 +352,7 @@ iPadでNetflixを開くと、こちらではジブリ作品が観られるらし
 
 またチェコクローナの現金の消化もしたかったので、同じ敷地にある聖ペトロ・パウロ大聖堂の中にも入った。
 
-![]({{ site.baseurl }}/assets/img/2026-01-22-eurotrip_travelogue/1.9.15_Vysehrad_and_VyseHratky_038_(21073616912).jpg)
+![]({{ site.baseurl }}/assets/img/2026-01-22-eurotrip_travelogue/1.9.15_Vysehrad_and_VyseHratky_038_(21073616912).jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">
   聖ペトロ・パウロ大聖堂 写真撮影が禁止であったため、
   <a href="https://cs.wikipedia.org/wiki/Bazilika_svat%C3%A9ho_Petra_a_Pavla#/media/Soubor:1.9.15_Vysehrad_and_VyseHratky_038_(21073616912).jpg">

@@ -7,10 +7,9 @@ disqus:
 google-ID: 'G-W1PYX136X2'
 
 menu:
-- {name: 'Blog',       url: 'blog'}
-- {name: 'Documentation',      url: 'documentation'}
-- {name: 'Playlist',      url: 'playlist'}
-- {name: 'About',              url: 'about'}
+- {name: 'Blog',       url: '/'}
+- {name: 'Playlist',      url: '/playlist'}
+- {name: 'About',              url: '/about'}
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
 social:

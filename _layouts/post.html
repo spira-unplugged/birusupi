@@ -30,7 +30,7 @@ layout: default
           </div>
 
           {% if page.image %}
-            <div class="featured-image post-cover">
+            <div class="featured-image">
               <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" loading="eager" fetchpriority="high"{{ page.image | image_dims }}>
             </div>
           {% endif %}

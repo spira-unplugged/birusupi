@@ -2,8 +2,8 @@
 layout: default
 ---
 
-<div class="page-content category-content">
-  <header class="page-hero page-hero-category">
+<div class="page-content archive-content">
+  <header class="page-hero">
     <h1>
       {% if page.type == 'month' %}
         {{ page.date | date: "%Y年%-m月" }}
@@ -14,10 +14,6 @@ layout: default
     <p class="page-subtitle">{{ page.posts | size }} 件の記事</p>
   </header>
 
-  <section class="category-grid">
-    {% assign archive_posts = page.posts | sort: 'date' | reverse %}
-    {% for post in archive_posts %}
-      {% include category-card.html post=post %}
-    {% endfor %}
-  </section>
+  {% assign archive_posts = page.posts | sort: 'date' | reverse %}
+  {% include post-grid.html posts=archive_posts %}
 </div>

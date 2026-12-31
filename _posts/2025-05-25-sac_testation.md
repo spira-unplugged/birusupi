@@ -2,7 +2,6 @@
 layout: post
 title: "アニメ 攻殻機動隊 STAND ALONE COMPLEX 第2話 暴走の証明 の魅力"
 author: "Birusupi"
-categories: blog
 tags: [攻殻機動隊, STAND ALONE COMPLEX, アニメレビュー, SFアニメ, ネタバレ, 暴走の証明]
 excerpt: "アニメ 攻殻機動隊 STAND ALONE COMPLEX 第2話 暴走の証明 の魅力"
 image: /assets/img/2025-05-25-sactestation/image0.png
