@@ -113,6 +113,7 @@ span.pagination-button {
   .home-card-media {
     height: 100%;
     min-height: 136px;
+    contain: size;
   }
 
   .home-card-body {

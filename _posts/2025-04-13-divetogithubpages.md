@@ -31,7 +31,7 @@ noteも同じでした。最初は自由に書ける場所だと思っていま�
 
 note、Instagram、X（旧Twitter）を眺めていて気になるのは、情報量の多さです。
 
-![]({{ site.baseurl }}/assets/img/2025-04-13-divetogithubpages/x-timeline-sock-ad.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2025-04-13-divetogithubpages/x-timeline-ad.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">X、どうなってんねんこの情報量</div>
 

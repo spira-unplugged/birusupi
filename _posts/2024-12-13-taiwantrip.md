@@ -67,7 +67,7 @@ last_modified_at: 2024-12-13 00:00:00 +0900
 
 コーヒーは言わずもがなでしたが、たまごサンドがめちゃくちゃ美味しかった…。今まで食べたたまごサンドで一番美味しかったかもしれません。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/iced-coffee-glass-jar.jpg){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/test-tube-iced-coffee.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">試験管のはアイスコーヒー<br>冷たくても美味しいコーヒーは良いコーヒーらしいです</div>
 
 ![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/egg-sandwich.jpg){:loading="lazy" decoding="async"}

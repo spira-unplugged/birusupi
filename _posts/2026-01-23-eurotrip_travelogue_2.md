@@ -391,7 +391,7 @@ last_modified_at: 2026-01-24 00:00:00 +0900
 マドリードは確かに美しい街だったが、オーバーツーリズム気味で、どこへ行っても人混みだった。到着してすぐ、正直少し辟易してしまった。  
 長旅で疲労も溜まっている。
 
-![]({{ site.baseurl }}/assets/img/2026-01-22-eurotrip_travelogue/madrid-bus-terminal.jpg){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-01-22-eurotrip_travelogue/madrid-atocha-station.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">旅の終着地 マドリード</div>
 
 早々にホステルへチェックインし、この日は軽く市街を散策するだけにして終えた。
