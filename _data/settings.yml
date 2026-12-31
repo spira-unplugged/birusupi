@@ -17,7 +17,6 @@ social:
 - {icon: 'x-twitter', style: 'brands', link:    'https://x.com/singingsores'}
 - {icon: 'bluesky', style: 'brands', link:    'https://bsky.app/profile/thesightofspira.bsky.social'}
 # - {icon: 'instagram', link:    'https://www.instagram.com/thesightofspira/'}
-# - {icon: 'tumblr', link:    'https://removed.tumblr.com/'}
 - {icon: 'github', style: 'brands', link:    'https://github.com/spira-unplugged'}
 - {icon: 'lastfm', style: 'brands', link:    'https://www.last.fm/ja/user/realmofflight'}
 #- {icon: 'paypal', link:    'https://paypal.me/birusupi'}

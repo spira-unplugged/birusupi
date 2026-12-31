@@ -48,13 +48,13 @@ layout: default
         <div class="post-navigation">
           {% if page.next %}
             <a class="next-post" href="{{ page.next.url | relative_url }}">
-              <span class="post-nav-label">← 前の記事</span>
+              <span class="post-nav-label">← 新しい記事</span>
               <span class="post-nav-title">{{ page.next.title }}</span>
             </a>
           {% endif %}
           {% if page.previous %}
             <a class="prev-post" href="{{ page.previous.url | relative_url }}">
-              <span class="post-nav-label">次の記事 →</span>
+              <span class="post-nav-label">古い記事 →</span>
               <span class="post-nav-title">{{ page.previous.title }}</span>
             </a>
           {% endif %}
