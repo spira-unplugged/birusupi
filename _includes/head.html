@@ -60,7 +60,7 @@
   <meta property="article:tag" content="{{ tag | xml_escape }}">
   {%- endfor %}
 
-  {%- assign words = page.content | strip_html | number_of_words -%}
+  {%- assign words = page.content | strip_html | number_of_words: "auto" -%}
   {%- assign read_minutes = words | divided_by: 400 | plus: 1 -%}
   <meta name="twitter:label1" content="Written by">
   <meta name="twitter:data1" content="{{ page.author | default: site.author }}">

@@ -7,14 +7,14 @@ layout: null
   {%- assign now = site.time | date: "%s" | plus: 0 -%}
   {%- comment -%} Static pages {%- endcomment -%}
   {%- for page in site.pages -%}
-  {%- unless page.sitemap == false or page.permalink == "404.html" or page.url == "/404.html" or page.noindex -%}
+  {%- unless page.sitemap == false or page.permalink == "404.html" or page.url == "/404.html" or page.noindex or page.url contains "/page/" -%}
   {%- assign url_no_html = page.url | replace: ".html", "" -%}
   {%- assign ext = page.url | split: "." | last -%}
   {%- if ext == page.url or ext == "html" -%}
   <url>
-    <loc>{{ page.url | absolute_url }}</loc>
+    <loc>{{ page.url | replace: "/index.html", "/" | absolute_url }}</loc>
     <lastmod>{{ page.last_modified_at | default: page.date | default: site.time | date_to_xmlschema }}</lastmod>
-    {%- if page.url == "/" %}
+    {%- if page.url == "/" or page.url == "/index.html" %}
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     {%- else %}

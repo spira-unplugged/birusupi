@@ -76,7 +76,7 @@
       {%- if page.tags and page.tags.size > 0 %}
       "keywords": {{ page.tags | join: ", " | jsonify }},
       {%- endif %}
-      "wordCount": {{ page.content | strip_html | number_of_words }}
+      "wordCount": {{ page.content | strip_html | number_of_words: "auto" }}
       {%- if page.image -%}
       ,"image": {
         "@type": "ImageObject",
