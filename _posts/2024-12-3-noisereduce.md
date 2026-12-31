@@ -4,7 +4,7 @@ title: "noisereduceを用いた音声ノイズの除去"
 author: "Birusupi"
 tags: [Python, ノイズ除去, 音声処理, noisereduce, ハイブリッドセミナー, 録音トラブル, Web会議, 社内DX, 音声ファイル処理, 技術メモ]
 excerpt: "Pythonライブラリnoisereduceを使って、社内セミナー録音のノイズ除去に挑戦。実際のコードと処理手順を紹介。"
-image: /assets/img/2024-12-3-noisereduce/001.jpg
+image: /assets/img/2024-12-3-noisereduce/audio-waveform.jpg
 last_modified_at: 2024-12-03 00:00:00 +0900
 ---
 
@@ -118,5 +118,5 @@ print("ノイズ除去、ローカットフィルタリング、ノーマライ�
 
 本プログラムで職場の講演録音に含まれたノイズをある程度除去できました。当日聴講できなかった、音割れがあって聴講を辞めてしまったなどの理由で後日配信を視聴する職員が多かったと聞いているので、役に立ったようで良かったです。
 
-![]({{ site.baseurl }}/assets/img/2024-12-3-noisereduce/003.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-3-noisereduce/sashimi-lunch.png){:loading="lazy" decoding="async"}
 <div class="img-cap">お礼に連れてっていただいたランチのお刺身</div>

@@ -2,7 +2,7 @@
 layout: page
 title: About
 permalink: /about
-image: /assets/img/about.jpg
+image: /assets/img/ibiza-airport-runway.webp
 description: このサイトの運営方針、自己紹介、ポリシーをまとめています。
 twitter_card: summary_large_image
 last_modified_at: 2026-03-10 00:00:00 +0900

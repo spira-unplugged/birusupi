@@ -4,7 +4,7 @@ title: "アニメ 攻殻機動隊 STAND ALONE COMPLEX 第2話 暴走の証明 �
 author: "Birusupi"
 tags: [攻殻機動隊, STAND ALONE COMPLEX, アニメレビュー, SFアニメ, ネタバレ, 暴走の証明]
 excerpt: "アニメ 攻殻機動隊 STAND ALONE COMPLEX 第2話 暴走の証明 の魅力"
-image: /assets/img/2025-05-25-sactestation/image0.png
+image: /assets/img/2025-05-25-sactestation/sac-testation-tank-chase.png
 last_modified_at: 2025-05-25 00:00:00 +0900
 ---
 
@@ -61,7 +61,7 @@ last_modified_at: 2025-05-25 00:00:00 +0900
 
 ここの感情が流れ込むカットの演出は、最初見たときは感動して涙が出ました。アニメの中で、実写真を走馬灯のように巡らせることで、加護という人物や家族への想いのリアリティを凄まじく効果的にもたらしている。もはや加護という人物はこの世に本当に存在しているように思えます。しかし、脳を焼き切られることで加護という人物は完全に死を迎えてしまった。非常にビターな終わり方です。フィクションと分かっているのにとても虚しい気持ちになってしまう。
 
-![]({{ site.baseurl }}/assets/img/2025-05-25-sactestation/image1.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2025-05-25-sactestation/kusanagi-kago-memories.png){:loading="lazy" decoding="async"}
 <div class="img-cap">草薙に流れ込む加護の意識</div>
 
 ### 4. 公安9課のチームワーク
@@ -113,7 +113,7 @@ HAW-206を開発した剣菱重工もまた、最初は情報提供に後ろ向�
 
 このように『暴走の証明』は、軍需産業、国家、治安機関、民間企業という複数の力が責任と利害でせめぎ合う社会構造のミニチュアとして秀逸に構成されています。
 
-![]({{ site.baseurl }}/assets/img/2025-05-25-sactestation/image2.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2025-05-25-sactestation/aramaki-negotiation.png){:loading="lazy" decoding="async"}
 <div class="img-cap">剣菱重工と交渉する荒巻</div>
 
 ### 6. おわりに

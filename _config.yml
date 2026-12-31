@@ -82,4 +82,4 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/img/about.jpg
+      image: /assets/img/ibiza-airport-runway.webp

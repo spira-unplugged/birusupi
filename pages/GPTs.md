@@ -3,7 +3,7 @@ layout: page
 published: false
 title: GPTs
 permalink: /gpts
-image: /assets/img/gpts.png
+image: /assets/img/snowy-mountain-range.png
 description: 自作した ChatGPT GPTs の一覧と会話例。ヤフコメ風、村上春樹風など、目的特化の GPT を紹介します。
 twitter_card: summary_large_image
 last_modified_at: 2025-04-22 00:00:00 +0900

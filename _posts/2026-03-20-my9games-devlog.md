@@ -4,7 +4,7 @@ title: "私を構成する9つのゲーム MY9GAMES（My 9 Games）開発の振�
 author: "Birusupi"
 tags: [個人開発, Webアプリ, 公開運用, 設計, ポストモーテム, My9Games]
 excerpt: "個人開発のWEBアプリが超絶バズった記録"
-image: /assets/img/2026-03-20-my9games-devlog/001.png
+image: /assets/img/2026-03-20-my9games-devlog/my9games-homepage.png
 last_modified_at: 2026-10-01 00:00:00 +0900
 ---
 
@@ -14,7 +14,7 @@ last_modified_at: 2026-10-01 00:00:00 +0900
 
 2016年1月〜2月頃にTwitterやInstagramで爆発的に流行した「私を構成する9枚」というミームをご存知でしょうか。音楽アルバムを9枚並べて、自分の趣味や人格を表現する、懐かしの文化です。
 
-![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/002.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/nine-albums-google-image-search.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">Google画像検索で見る「私を構成する9枚」ミームの例</div>
 
@@ -70,7 +70,7 @@ last_modified_at: 2026-10-01 00:00:00 +0900
 
 画像で保存できて、共有URLでも見せられる！そこまでできたら面白いし、自分をアピールする場であるSNSで流行るに違いないと直感しました。
 
-![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/004.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/my9games-top-nine-editor.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">作成ページ。トレンド上位の9本を入れてみたところ</div>
 
@@ -78,7 +78,7 @@ last_modified_at: 2026-10-01 00:00:00 +0900
 
 2月13日に考え始めて、15日にはある程度動くものが出来ました。ゲームを検索して、9本選んで、3×3に並べて、コメントを入れて、画像として保存できる。まずはそこまでできるざっくりとしたアプリを作るのが目標でした。
 
-![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/005.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/my9games-game-search.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">ゲームの検索画面</div>
 
@@ -90,7 +90,7 @@ MVPを作った翌日から、共有機能やbot対策、アクセス制限の�
 
 このWebアプリの最大の特徴は、やはり共有URLの発行機能ですよね。
 
-![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/006.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/my9games-hajimesyacho-share.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">共有ページ。はじめしゃちょーさんの9本</div>
 
@@ -104,7 +104,7 @@ MVPを作った翌日から、共有機能やbot対策、アクセス制限の�
 
 [みんなの9本トレンド \| 人気ゲームランキング \| MY9GAMES](https://my9games.com/trends)
 
-![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/007.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/my9games-trends.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">トレンドページ（2026年10月1日時点）</div>
 
@@ -126,7 +126,7 @@ MVPを作った翌日から、共有機能やbot対策、アクセス制限の�
 
 再公開直後の3月5日23時ごろには、GA4の過去30分アクティブユーザー数が28,000名を超えていました。皆さん待ち望んでくれていたのかもしれません。
 
-![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/003.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2026-03-20-my9games-devlog/my9games-ga4-traffic-peak.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">3月5日23時ごろのアクセスピーク。GA4のリアルタイム画面より</div>
 

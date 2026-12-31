@@ -5,7 +5,7 @@ title: "静かな山小屋をつくる理由―思想と表現の純度を保つ
 author: "Birusupi"
 tags: [思想, 自己表現, GitHub Pages]
 excerpt: "なぜGitHub Pagesに言葉を置くのか。思想の純度を守るための静かな山小屋を作った話。"
-image: /assets/img/2025-04-13-divetogithubpages/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg
+image: /assets/img/2025-04-13-divetogithubpages/hammershoi-woman-seen-from-behind.jpg
 last_modified_at: 2026-06-21 00:00:00 +0900
 ---
 
@@ -31,7 +31,7 @@ noteも同じでした。最初は自由に書ける場所だと思っていま�
 
 note、Instagram、X（旧Twitter）を眺めていて気になるのは、情報量の多さです。
 
-![]({{ site.baseurl }}/assets/img/2025-04-13-divetogithubpages/screenshot-2025-04-15.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2025-04-13-divetogithubpages/x-timeline-sock-ad.png){:loading="lazy" decoding="async"}
 
 <div class="img-cap">X、どうなってんねんこの情報量</div>
 
@@ -81,7 +81,7 @@ Markdownで書くこと自体にも、どこか禅的な趣があります。装
 
 アウトプットの純度は、どんな空間で書くかで決まる。これは、テクニックをいくら磨いても辿り着けない種類の真理なのだと思います。
 
-![]({{ site.baseurl }}/assets/img/2025-04-13-divetogithubpages/Vilhelm_Hammershoi_Stue_med_kvinde_1901.jpg){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2025-04-13-divetogithubpages/hammershoi-interior-with-woman.jpg){:loading="lazy" decoding="async"}
 
 <div class="img-cap">ピアノを弾く妻イーダのいる室内（1910） - ヴィルヘルム・ハンマースホイ</div>
 

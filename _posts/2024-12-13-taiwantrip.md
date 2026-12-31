@@ -4,7 +4,7 @@ title: "台湾旅行記 SONY RX100とともに"
 author: "Birusupi"
 tags: [台湾旅行, RX100, SONY, 旅カメラ, コンデジ, 写真日記, ガジェット紹介, 軽量装備, ミニマル旅行, 出張ログ]
 excerpt: "2泊3日の台北出張（ほぼ旅行）を、名機RX100と共に記録。軽量装備で巡った台湾の街並みと旅メモ。"
-image: /assets/img/2024-12-13-taiwantrip/001.png
+image: /assets/img/2024-12-13-taiwantrip/taipei-street-crossing.jpg
 last_modified_at: 2024-12-13 00:00:00 +0900
 ---
 
@@ -29,10 +29,10 @@ last_modified_at: 2024-12-13 00:00:00 +0900
 
 この日はホテルで暫く休養を取って回復したのち、近隣にある夜市（寧夏夜市）まで出歩いて簡単にご飯を食べて床につきました。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/003.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/ningxia-night-market.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">寧夏夜市</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/004.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taipei-neon-shop-sign.jpg){:loading="lazy" decoding="async"}
 
 <div class="img-cap">日本人なら漢字だけで何が売っているのか分かるもんです</div>
 
@@ -40,25 +40,25 @@ last_modified_at: 2024-12-13 00:00:00 +0900
 
 写真多めでお送りします。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/005.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/goldfish-pond.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">独特な尾ひれの金魚</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/006.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/initial-d-scooter.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">イニシャルD原チャ</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/007.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/longshan-temple.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">龍山寺</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/008.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taiwan-pepper-bun.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">胡椒餅</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/009.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/charli-xcx-taipei-station.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">台北駅にあったCharli XCXの広告</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/010.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taipei-mrt-tokens.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">BL板南線のICトークンコイン（切符）<br>これをゲートにかざして乗ります</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/011.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taipei-101-apple-store.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">台北101のApple Store</div>
 
 夜になり、歩き疲れて入った喫茶店が森高砂咖啡館という台湾コーヒーの名店だったようで、コーヒーとたまごサンドを頂きました。
@@ -67,32 +67,32 @@ last_modified_at: 2024-12-13 00:00:00 +0900
 
 コーヒーは言わずもがなでしたが、たまごサンドがめちゃくちゃ美味しかった…。今まで食べたたまごサンドで一番美味しかったかもしれません。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/012.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/iced-coffee-glass-jar.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">試験管のはアイスコーヒー<br>冷たくても美味しいコーヒーは良いコーヒーらしいです</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/013.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/egg-sandwich.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">絶品だったたまごサンド</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/014.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taipei-vegetarian-restaurant-sign.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">老爺卍素食という字面の良さ<br>素食は台湾の精進料理で卍は素食を表します</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/015.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/rog-gaming-cafe.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">ゲーミングPCが沢山置いてあるゲームセンター<br>みんなLOLみたいなのやってた</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/016.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taiwan-beer.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">台湾ビールで〆</div>
 
 ### 3日目
 
 ホテルのチェックアウト後に用務のために迪化街の方に行きましたので、ついで近辺で朝食を食べることにしました。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/017.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/dihua-street-morning.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">オープン前の閑散とした迪化街<br>朝10時くらいですがとっても静か<br><br>本当は1、2日目に食べようとしていたのですが逃していた魯肉飯をついに食べることが出来たので、台北旅行のミッションはほぼクリアしたと言ったところ。</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/018.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/lu-rou-fan.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">空いていたお店で魯肉飯<br><br>その後仕事を終えMRTで桃園空港まで向かい、帰路につきました。</div>
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/019.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/taoyuan-airport-mrt-view.jpg){:loading="lazy" decoding="async"}
 <div class="img-cap">MRTからパシャリ</div>
 
 
@@ -107,7 +107,7 @@ last_modified_at: 2024-12-13 00:00:00 +0900
 
 旅歩き時のセットが先日のAmazonブラックフライデーで上手くまとまったので、ご紹介したいと思います。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/020.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/travel-gadgets-camera.png){:loading="lazy" decoding="async"}
 <div class="img-cap">これらと財布、パスポートをウエストポーチにIN<br>（これはiPhone 12 miniで撮影）</div>
 
 ### コンパクトデジタルカメラ SONY DSC-RX100
@@ -126,7 +126,7 @@ Zeissの名レンズ Vario-Sonnar T\*と1.0型（13.2×8.8mm）サイズのセ�
 MacBook Proの充電器はその筆頭ですが、どうしてそんなに大きくなっちゃったんですかーとなってしまう。それを解消してくれるこの製品はパワーエレクトロニクス技術の進歩の賜物なのかなと思っています。
 小さいこれ1つでスマホからだいたいのノートPCまで全て充電可能なのはとてもありがたいです。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/021.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/anker-nano-ii-size.png){:loading="lazy" decoding="async"}
 <div class="img-cap">Anker公式HP <a href="https://www.ankerjapan.com/pages/anker-nano-2">Anker Nano Ⅱ</a>より</div>
 
 
@@ -146,7 +146,7 @@ MacBook Proの充電器はその筆頭ですが、どうしてそんなに大き
 私はApple Watchを充電しながら使うことはまずありませんので、ケーブルの必要性はiPhoneより乏しいかなと思います。
 ちなみに後述のAirPods Proの第2世代以降はApple Watch充電器でも充電が出来るのですが、この製品でも充電可能です。
 
-![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/022.png){:loading="lazy" decoding="async"}
+![]({{ site.baseurl }}/assets/img/2024-12-13-taiwantrip/airpods-pro-charging.png){:loading="lazy" decoding="async"}
 <div class="img-cap">AirPods Proも充電できますよ</div>
 
 [Amazon.co.jpで購入する](https://www.amazon.co.jp/s?k=Anker+Portable+Magnetic+Charger+for+Apple+Watch&tag=githubpages-22)
